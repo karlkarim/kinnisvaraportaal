@@ -16,7 +16,7 @@
     "@turf/turf": "^7.2.0",
     "@vercel/postgres": "^0.10.0",
     "bcrypt": "^5.1.1",
-    "csv-parse": "^5.5.3",
+    "csv-parse": "^7.0.2",
     "dotenv": "^16.4.1",
     "exceljs": "^4.4.0",
     "framer-motion": "^12.10.4",
